@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLP Literacy Bridge | Puente de Alfabetización</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Cambria', 'Georgia', serif; }
+        .bg-custom-blue { background-color: #2c5282; }
+        .text-custom-blue { color: #2c5282; }
+        .bg-soft-blue { background-color: #ebf8ff; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="sticky top-0 z-50 bg-white shadow-sm p-2 flex justify-end gap-2">
+        <button onclick="setLanguage('en')" class="px-4 py-1 rounded-full border border-blue-800 hover:bg-blue-800 hover:text-white transition">English</button>
+        <button onclick="setLanguage('es')" class="px-4 py-1 rounded-full border border-blue-800 hover:bg-blue-800 hover:text-white transition">Español</button>
+    </div>
+
+    <header class="bg-custom-blue text-white py-12 px-6 text-center">
+        <h1 id="title" class="text-4xl font-bold mb-4">The Literacy Bridge</h1>
+        <p id="subtitle" class="text-xl opacity-90">Empowering 1st-3rd Grade Leaders in our MLP Classroom</p>
+    </header>
+
+    <main class="max-w-5xl mx-auto p-6">
+        
+        <section class="grid md:grid-cols-2 gap-8 items-center my-12">
+            <div>
+                <h2 id="welcome-title" class="text-3xl font-bold text-custom-blue mb-4">Welcome, Families!</h2>
+                <p id="welcome-desc" class="text-lg leading-relaxed">
+                    We believe literacy is the key to independence. Whether your child navigates the world with a wheelchair or processes information uniquely like those with Down Syndrome, they are a <strong>Self-Directed Leader</strong>. This site helps you bridge the gap between school and home.
+                </p>
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-2xl bg-gray-200 aspect-video flex items-center justify-center text-center p-4">
+                <p class="italic text-gray-600">
+                    <i class="fas fa-image block text-4xl mb-2"></i>
+                    [Image: A diverse classroom showing a child in a wheelchair laughing with a peer with Down Syndrome while sharing a large tactile book.]
+                </p>
+            </div>
+        </section>
+
+        <hr class="my-10">
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+            <a href="#" class="flex flex-col items-center p-6 bg-white rounded-lg shadow hover:shadow-md border-b-4 border-blue-500 transition">
+                <i class="fas fa-handshake text-4xl text-custom-blue mb-3"></i>
+                <span id="btn-partnership" class="font-bold text-center">Partnership Frameworks</span>
+            </a>
+            <a href="#" class="flex flex-col items-center p-6 bg-white rounded-lg shadow hover:shadow-md border-b-4 border-blue-500 transition">
+                <i class="fas fa-users-viewfinder text-4xl text-custom-blue mb-3"></i>
+                <span id="btn-inclusivity" class="font-bold text-center">Relationships & Inclusivity</span>
+            </a>
+            <a href="#" class="flex flex-col items-center p-6 bg-white rounded-lg shadow hover:shadow-md border-b-4 border-blue-500 transition">
+                <i class="fas fa-comment-dots text-4xl text-custom-blue mb-3"></i>
+                <span id="btn-comm" class="font-bold text-center">Communication for Questions</span>
+            </a>
+        </div>
+
+        <section class="bg-soft-blue p-8 rounded-2xl mb-12">
+            <h2 id="activity-h" class="text-2xl font-bold mb-6 flex items-center gap-2">
+                <i class="fas fa-star text-yellow-500"></i> Leadership Through Literacy
+            </h2>
+            
+            <div class="space-y-8">
+                <div class="bg-white p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-blue-900 border-b pb-2 mb-4">1st Grade: The "Choice" Reader</h3>
+                    <p class="mb-4 italic">Goal: Executive functioning through selection.</p>
+                    <ul class="list-disc ml-6 space-y-2">
+                        <li><strong>Activity:</strong> Student chooses 3 books based on "Mood" (e.g., "Happy," "Exciting").</li>
+                        <li><strong>Step:</strong> Student places books in their own "Reading Bin."</li>
+                        <li><strong>Parent Role:</strong> Supervise the physical safety, but do not pick the books!</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-blue-900 border-b pb-2 mb-4">2nd Grade: The "Narrator" Leader</h3>
+                    <p class="mb-4 italic">Goal: Verbal fluency and confidence.</p>
+                    <ul class="list-disc ml-6 space-y-2">
+                        <li><strong>Activity:</strong> Student "reads" the pictures to a sibling or stuffed animal.</li>
+                        <li><strong>Step:</strong> Student explains the "Problem" and "Solution" in the story.</li>
+                        <li><strong>Parent Role:</strong> Be the audience. Only ask "Why?" to keep the lead moving.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-blue-900 border-b pb-2 mb-4">3rd Grade: The "Researcher"</h3>
+                    <p class="mb-4 italic">Goal: Self-directed inquiry.</p>
+                    <ul class="list-disc ml-6 space-y-2">
+                        <li><strong>Activity:</strong> Student finds 5 "
